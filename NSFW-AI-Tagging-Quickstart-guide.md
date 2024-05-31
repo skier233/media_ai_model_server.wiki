@@ -1,1 +1,1 @@
-tbd
+# NSFW AI Tagging Quickstart guide
