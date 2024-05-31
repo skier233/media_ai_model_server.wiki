@@ -14,6 +14,7 @@
 3. Scroll down to the bottom to find **Plugin Tasks**.
 4. Select **AI Tagger** -> **Tag Scenes**.
 5. Run this task twice to install any necessary dependencies and set up required tags in Stash to use the plugin.
+  * If you run into any errors in the stash logs during this installation, they can likely be fixed by going to the folder where the plugin is installed `<your-stash-directory>/plugins/community/ai_tagger` and running `pip install -r requirements.txt`
 
 # Using the Plugin
 
