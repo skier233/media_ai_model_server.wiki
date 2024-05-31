@@ -23,6 +23,8 @@
 3. Navigate to **Settings** -> **Tasks** -> **AI Tagger**.
 4. Run `Tag Images` to tag images with the `AI_TagMe` tag, or `Tag Scenes` to tag scenes with the `AI_TagMe` tag.
 
+* After tagging images or scenes, those scenes or images will be tagged with `AI_Tagged` and any tags that were applied or if the file wasn't readable or hit an error, they will instead be tagged with `AI_Errored`
+
 # Customizing the Plugin (Optional)
 
 To customize the plugin, navigate to the plugin directory located at `<your-stash-directory>/plugins/community/ai_tagger`. Inside this folder, you can customize two files:
