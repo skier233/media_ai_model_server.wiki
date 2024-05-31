@@ -1,3 +1,6 @@
+# Prerequisites
+* [stash](https://github.com/stashapp/stash) is installed with something to tag registered with it (images or scenes)
+* python is installed in whatever environment stash is installed from (directly on the computer, docker, virtualenv, etc)
 # Installation
 
 1. In Stash, go to **Settings** -> **Plugins** -> **Available Plugins** -> **Community (stable)**.
