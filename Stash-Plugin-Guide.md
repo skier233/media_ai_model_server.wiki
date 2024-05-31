@@ -1,5 +1,5 @@
 # Installation
-To install, in stash go to Settings->Plugins->Available Plugins->Community (stable) and search AI at the top and choose "AI Tagger"
+To install, in stash go to Settings->Plugins->Available Plugins->Community (stable) and search AI at the top and choose `AI Tagger` and hit `Install`.
 
 # Setup
 Once installed, ensure that the AI server is running and then go to Settings->Tasks and scroll down to the bottom to plugin tasks and then choose
