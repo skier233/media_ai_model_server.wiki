@@ -1,6 +1,7 @@
 # Prerequisites
 * [stash](https://github.com/stashapp/stash) is installed with something to tag registered with it (images or scenes)
 * [python](https://www.python.org/downloads/) is installed in whatever environment stash is installed from (directly on the computer, docker, virtualenv, etc)
+* AI Server is up and running. See https://github.com/skier233/nsfw_ai_model_server/wiki/NSFW-AI-Tagging-Quickstart-Guide
 # Installation
 
 1. In Stash, go to **Settings** -> **Plugins** -> **Available Plugins** -> **Community (stable)**.
