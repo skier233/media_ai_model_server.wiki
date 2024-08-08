@@ -3,7 +3,9 @@
 * Read the [Limitations](https://github.com/skier233/nsfw_ai_model_server?tab=readme-ov-file#limitations)
 
 # Setup
-1. Install the AI Server using the [installation instructions](https://github.com/skier233/nsfw_ai_model_server?tab=readme-ov-file#installation-instructions).
+1. Install the AI Server using the installation instructions:
+   - [Regular Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions)
+   - [Docker Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(Docker))
 1. Download an AI Model from the [AI Models Page](https://github.com/skier233/nsfw_ai_model_server/wiki/AI-Models).
 1. For most users, the easiest way to use the AI Server will be with [stash](https://github.com/stashapp/stash) which is a cutting edge community-driven local porn organizer for videos and images.
 1. Once stash is installed, you can [install the AI Tagger plugin](https://github.com/skier233/nsfw_ai_model_server/wiki/Stash-Plugin-Guide) which will communicate with the AI Server from stash.
