@@ -19,4 +19,5 @@ The AI Models available here are state-of-the-art boasting far higher accuracy t
 
 ### Try It Out
 To see the benefits of NSFW AI Tagging yourself, feel free to join as a Patron Member or try the free AI Model:
+
 [Quickstart Guide](https://github.com/skier233/nsfw_ai_model_server/wiki/NSFW-AI-Tagging-Quickstart-Guide)
