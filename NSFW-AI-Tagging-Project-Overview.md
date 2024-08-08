@@ -14,6 +14,7 @@ The AI Models available here are state-of-the-art boasting far higher accuracy t
 
 ### Available Tags
 [List of Currently Available Tags](https://docs.google.com/spreadsheets/d/1MbULbXaUMjvuGo066SuPaJVjBSSA57jhS3DAtvWNpwI/edit?usp=sharing) 
+
 [*Rough Draft* List of Future Tags](https://docs.google.com/spreadsheets/d/13dFiZDMqpoaeOWo-M4LBweOAwkcmetgzYHMdqGIK328/edit?usp=sharing)
 
 ### Try It Out
