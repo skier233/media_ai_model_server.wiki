@@ -1,1 +1,1 @@
-a
+To get started with running the AI Server, see the [Quick Start Guide](https://github.com/skier233/nsfw_ai_model_server/wiki/NSFW-AI-Tagging-Quickstart-Guide)
