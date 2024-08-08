@@ -11,3 +11,11 @@ The AI Models available here are state-of-the-art boasting far higher accuracy t
   - Using the AI results, you can better organize your content library and easily categorize content, delete unwanted content, and enable making it easier to find what you want, when you want.
 * **Future Content Recommendation**
   - As these AI Models progress and more models are released covering even more tags, this data will be useful for content recommendation which will allow you to find new content that you would like based on content that you know you like already.
+
+### Available Tags
+[List of Currently Available Tags](https://docs.google.com/spreadsheets/d/1MbULbXaUMjvuGo066SuPaJVjBSSA57jhS3DAtvWNpwI/edit?usp=sharing)
+[*Rough Draft* List of Future Tags](https://docs.google.com/spreadsheets/d/13dFiZDMqpoaeOWo-M4LBweOAwkcmetgzYHMdqGIK328/edit?usp=sharing)
+
+### Try It Out
+To see the benefits of NSFW AI Tagging yourself, feel free to join as a Patron Member or try the free AI Model:
+[Quickstart Guide](https://github.com/skier233/nsfw_ai_model_server/wiki/NSFW-AI-Tagging-Quickstart-Guide)
