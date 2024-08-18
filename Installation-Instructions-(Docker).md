@@ -14,7 +14,7 @@
 
    - **Windows:**
 
-     Follow the instructions [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html) to set up the NVIDIA Container Toolkit on Windows.
+     Follow the instructions [here](https://docs.docker.com/desktop/gpu/) to set up the GPU support for Windows.
 
 ### Building the Docker Container
 
