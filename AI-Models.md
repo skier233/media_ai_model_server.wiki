@@ -7,7 +7,7 @@ Here is where you can find the best AI Models currently available to use with th
 |giddy music|Member|Sexual Actions|CPU compatible sexual actions model|https://www.patreon.com/posts/actions-ai-model-104539244|
 
 # Switching the currently enabled model
-When you have multiple AI models downloaded, there are time where you might want to swap which one is currently enabled. You can do this inside the config/config.yaml file. To swap to a different model, change these lines:
+When you have multiple AI models downloaded, there are times where you might want to swap which model is currently enabled. You can do this inside the config/config.yaml file. To swap to a different model, change these lines:
 ```
 active_pipelines: ["video_pipeline_vivid_galaxy", "image_pipeline_vivid_galaxy"]
 default_image_pipeline: "image_pipeline_vivid_galaxy"
