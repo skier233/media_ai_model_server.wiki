@@ -13,6 +13,6 @@ active_pipelines: ["video_pipeline_vivid_galaxy", "image_pipeline_vivid_galaxy"]
 default_image_pipeline: "image_pipeline_vivid_galaxy"
 default_video_pipeline: "video_pipeline_vivid_galaxy"
 ```
-These names such as "video_pipeline_vivid_galaxy" are file names to "pipelines" which are stored in config/pipelines.
+These names such as "video_pipeline_vivid_galaxy" are file names to "pipelines" which are stored in config/pipelines. You can choose a different pipeline from that folder and replace the above lines with the name of the different pipelines.
 
 Pipelines are basically a series of steps that get run in order to get AI results. These usually include things like preprocessing the images, running the AI model, and then doing any postprocessing on the results. These pipelines can even run multiple different models and combine the results together.
