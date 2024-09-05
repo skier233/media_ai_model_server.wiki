@@ -6,7 +6,7 @@ Here is where you can find the best AI Models currently available to use with th
 |gentler river|Member|Sexual Actions|36|Highest Accuracy Sexual Action Model|https://www.patreon.com/posts/improved-sexual-109040258|
 |distinctive haze|VIP|Sexual Actions|36|Slightly Less Accuracy but 80% Faster|https://www.patreon.com/posts/improved-actions-108196767|
 |gentler river|Member|Sexual Actions|36|CPU compatible sexual actions model|https://www.patreon.com/posts/sexual-actions-111498537|
-|iconic sky|VIP|Body Parts|20|ALPHA Body Parts Model|TBD|
+|iconic sky|VIP|Body Parts|20|ALPHA Body Parts Model|https://www.patreon.com/posts/body-parts-ai-110971249|
 
 # Switching the currently enabled model
 When you have multiple AI models downloaded, there are times where you might want to swap which model is currently enabled. You can do this inside the config/config.yaml file. To swap to a different model, change these lines:
