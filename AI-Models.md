@@ -2,7 +2,7 @@ Here is where you can find the best AI Models currently available to use with th
 |Model Name|Patron Tier|Tag Category|Tag Count|Purpose|Link|
 |----------|-----------|------------|---------|-------|----|
 |vivid galaxy|Free|Sexual Actions|10|Free GPU Only Model with 10 Sexual Action Tags|https://mega.nz/file/APxXXBrC#96R0vdA4nCn459VR2METk4e-A0uldH7TUZMnFA5y-ss|
-|vivid galaxy CPU|Free|Sexual Actions|10|Free CPU Model with 10 Sexual Action Tags|https://mega.nz/file/YWYwmajT#nTy_aJF36jus3rWzqWl7wyexxeT5CUQ2byxImAUpunQ|
+|vivid galaxy CPU|Free|Sexual Actions|10|Free CPU Model with 10 Sexual Action Tags|https://mega.nz/file/BaRVEAQT#vseslzl7dAG-WQovgRteZsA02HteHJ3J-bR4MMlqJyE|
 |gentler river|Member|Sexual Actions|36|Highest Accuracy Sexual Action Model|https://www.patreon.com/posts/improved-sexual-109040258|
 |distinctive haze|VIP|Sexual Actions|36|Slightly Less Accuracy but 80% Faster|https://www.patreon.com/posts/improved-actions-108196767|
 |gentler river|Member|Sexual Actions|36|CPU compatible sexual actions model|https://www.patreon.com/posts/sexual-actions-111498537|
