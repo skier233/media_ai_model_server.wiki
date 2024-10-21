@@ -14,4 +14,4 @@
 
 ## Updating Instructions
 
-To update from a previous version run (windows) `.\update.ps1` or (linux) `source .\update.sh`
+To update from a previous version run (windows) `.\update.ps1` or (linux) `source ./update.sh`
