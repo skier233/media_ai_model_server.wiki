@@ -6,7 +6,7 @@
 
 1. Download any models you want to use from the [models page](https://github.com/skier233/nsfw_ai_model_server/wiki/AI-Models) and unzip and copy the contents into the AI Server folder created in the previous step.
 
-1. Run (windows) `.\install.ps1` or (linux) `source .\install.sh`
+1. Run (windows) `.\install.ps1` or (linux) `source ./install.sh`
    
 1. (If using a patreon exclusive model) On the first time running the server, it will open a browser window to login with patreon to get your license.
 
