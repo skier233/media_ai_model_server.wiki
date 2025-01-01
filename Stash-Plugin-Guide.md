@@ -30,10 +30,6 @@
 1. Edit **Python Executable Path**: `<stash-venv-path>/bin/python`
 1. In Stash click Settings -> Plugins -> Reload Plugins
 
-# Setup
-
-
-
 # Using the Plugin
 
 1. **Marking for AI Tagging**:
