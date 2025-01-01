@@ -12,6 +12,7 @@
 
 1. Proceed with [installing the stash plugin](https://github.com/skier233/nsfw_ai_model_server/wiki/Stash-Plugin-Guide), or you can run the example client from the `example_client` folder.
 
+1. If you want to start the server again in the future, use (windows) `.\start.ps1` or (linux) `source ./start.sh`
 ## Updating Instructions
 
 To update from a previous version run (windows) `.\update.ps1` or (linux) `source ./update.sh`
