@@ -9,13 +9,5 @@ Here is where you can find the best AI Models currently available to use with th
 |iconic sky|VIP|Body Parts|20|ALPHA Body Parts Model|https://www.patreon.com/posts/body-parts-ai-110971249|
 |true lake|VIP|BDSM|49|BETA BDSM Model|tbd|
 
-# Switching the currently enabled model
-When you have multiple AI models downloaded, there are times where you might want to swap which model is currently enabled. You can do this inside the config/config.yaml file. To swap to a different model, change these lines:
-```
-active_pipelines: ["video_pipeline_vivid_galaxy", "image_pipeline_vivid_galaxy"]
-default_image_pipeline: "image_pipeline_vivid_galaxy"
-default_video_pipeline: "video_pipeline_vivid_galaxy"
-```
-These names such as "video_pipeline_vivid_galaxy" are file names to "pipelines" which are stored in config/pipelines. You can choose a different pipeline from that folder and replace the above lines with the name of the different pipelines.
-
-Pipelines are basically a series of steps that get run in order to get AI results. These usually include things like preprocessing the images, running the AI model, and then doing any postprocessing on the results. These pipelines can even run multiple different models and combine the results together.
+# Switching the currently enabled models
+To switch which AI models are currently active, run (windows) `.\select_models.ps1` or (linux) `./select_models.sh` and choose which models you want currently active.
