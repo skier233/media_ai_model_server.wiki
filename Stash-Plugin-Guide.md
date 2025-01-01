@@ -60,9 +60,9 @@ In these cases, the AI will reprocess the scene.
 
 # Customizing the Plugin (Optional)
 
-To customize the plugin, navigate to the plugin directory located at `<your-stash-directory>/plugins/community/ai_tagger`. Inside this folder, you can customize two files:
+To customize the plugin, navigate to the plugin directory located at `<your-stash-directory>/plugins/community/ai_tagger`. Inside this folder, you can customize the config.py:
 
-1. **`config.py`**:
+**`config.py`**:
    - Contains FRAME_INTERVAL which is the interval, in seconds, that the AI will process frames from the video. The default is 2 seconds which means the AI will process a frame at every 2s interval from the video. Lowering this value to 1 or 0.5s will make markers have more accurate start and end times at the cost of longer AI processing. Raising this value will decrease the AI processing time which could be helpful for underpowered computers.
    - Contains the link to the AI server (if changed).
    - Contains path_mutation which allows mutation of paths when sent from the Stash plugin to the AI Server. If your stash server and ai server are on different computers or in Docker you may likely need this. This works by replacing any instances of the first path with the second path for each item in path_mutation.
