@@ -5,6 +5,7 @@ If when installing or using the AI Server, you hit issues, here are some common 
 Solution:
 This is occurring because the path from stash is not valid where the AI Server is running. This is likely due to stash running on a different computer from stash or running in Docker. To solve, ensure you've setup a path_mutation in the AI Tagger plugin:
 [Docker Setup](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(Docker)#building-the-docker-container)
+
 [Separate Computer Setup](https://github.com/skier233/nsfw_ai_model_server/wiki/Using-the-AI-Server-on-a-different-computer-from-the-Stash-Server)
 
 # Still Having Issues?
