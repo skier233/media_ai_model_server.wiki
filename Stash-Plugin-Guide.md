@@ -9,6 +9,12 @@
 1. In Stash, go to **Settings** -> **Plugins** -> **Available Plugins** -> **Community (stable)**.
 1. Search for `AI Tagger` at the top.
 1. Select `AI Tagger` and hit **Install**.
+1. Ensure the AI server is running.
+1. Navigate to **Settings** -> **Tasks**.
+1. Scroll down to the bottom to find **Plugin Tasks**.
+1. Select **AI Tagger** -> **Tag Scenes**.
+1. Run this task twice to install necessary dependencies and set up required tags in Stash for the plugin.
+   - If you encounter any errors in the Stash logs during installation, navigate to the plugin directory `<your-stash-directory>/plugins/community/ai_tagger` and run `pip install -r requirements.txt`.
 
 # Docker Installation (For when running stash inside docker)
 
@@ -26,12 +32,7 @@
 
 # Setup
 
-1. Ensure the AI server is running.
-2. Navigate to **Settings** -> **Tasks**.
-3. Scroll down to the bottom to find **Plugin Tasks**.
-4. Select **AI Tagger** -> **Tag Scenes**.
-5. Run this task twice to install necessary dependencies and set up required tags in Stash for the plugin.
-   - If you encounter any errors in the Stash logs during installation, navigate to the plugin directory `<your-stash-directory>/plugins/community/ai_tagger` and run `pip install -r requirements.txt`.
+
 
 # Using the Plugin
 
