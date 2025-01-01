@@ -7,4 +7,4 @@ You may find that you don't care about some of the tags that the AI produces and
 Within this csv file, you'll see headers at the top row. Here is a description of what each of these columns is for:
 |OriginalTag|RenamedTag |MinMarkerDuration |MaxGap |RequiredDuration |TagThreshold|
 |----------|-----------|------------|---------|-------|----|
-|DO NOT EDIT|Name of the tag that will be shown in stash or any other clients |The minimum time in seconds (or in percent of video duration by using a % like 10%) that a marker must be long for it to be created | | | 
+|DO NOT EDIT|Name of the tag that will be shown in stash or any other clients |Minimum time in seconds (or in percent of video duration by using a % like 10%) that a marker must be long for it to be created |Only used with Old V1 Marker Generation Engine |Required total duration a tag must be present in a video for it to be added to the video tags|Threshold used for images. Don't edit unless you know what you're doing. 
