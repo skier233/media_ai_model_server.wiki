@@ -5,4 +5,6 @@ You may find that you don't care about some of the tags that the AI produces and
 1. Open the csv file in an editor like Excel on Windows or a Linux equivalent such as [Modern CSV](https://www.moderncsv.com/)
 ## Editing the CSV File
 Within this csv file, you'll see headers at the top row. Here is a description of what each of these columns is for:
-| OriginalTag | RenamedTag | MinMarkerDuration | MaxGap | RequiredDuration | TagThreshold
+|OriginalTag|RenamedTag |MinMarkerDuration |MaxGap |RequiredDuration |TagThreshold|
+|----------|-----------|------------|---------|-------|----|
+|  | | | | | 
