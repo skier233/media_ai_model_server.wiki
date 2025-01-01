@@ -53,8 +53,8 @@ Scenes previously tagged by the AI server can be updated in Stash to generate di
 2. The existing markers and scene tags will be replaced with ones generated from the stored AI results using the new settings.
 
 **Exceptions**:
-- If the active AI model on the server is different from the one used previously.
-- If the `frame_interval` in `config.py` (which defines how often frames in the scene should be processed by the AI) has changed since the scene was originally tagged.
+- If the active AI model on the server is a more accurate/newer version from the one used previously.
+- If the `frame_interval` in `config.py` (which defines how often frames in the scene should be processed by the AI) is lower than when the scene was originally tagged.
 
 In these cases, the AI will reprocess the scene.
 
