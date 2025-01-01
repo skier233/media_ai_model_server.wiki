@@ -1,7 +1,6 @@
 If when installing or using the AI Server, you hit issues, here are some common issues and solutions:
 
-## In the AI Server, you see an error like:
-`Error processing video: 400: Error reading ...`
+## In the AI Server, you see an error like: `Error processing video: 400: Error reading ...`
 
 Solution:
 This is most likely occurring because the path from stash is not valid where the AI Server is running. This is likely due to stash running on a different computer from stash or running in Docker. To solve, ensure you've setup a path_mutation in the AI Tagger plugin:
