@@ -4,7 +4,7 @@
 
 # Setup
 1. Install the AI Server using the installation instructions:
-   - [Regular Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(Recommended))
+   - [Reccomended Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(Recommended))
    - [Docker Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(Docker)-(Advanced))
 1. Download an AI Model from the [AI Models Page](https://github.com/skier233/nsfw_ai_model_server/wiki/AI-Models).
 1. For most users, the easiest way to use the AI Server will be with [stash](https://github.com/stashapp/stash) which is a cutting edge community-driven local porn organizer for videos and images.
