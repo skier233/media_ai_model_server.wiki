@@ -23,7 +23,7 @@
 1. Select `AI Tagger` and hit **Install**.
 1. Launch a shell on your computer (outside docker)
 1. Create a new python virtual environment: `python -m venv ./stash_venv`. Save this path for later `<stash-venv-path>`
-1. Activate the virtual environment: `source /root/.stash/venv/bin/activate`
+1. Activate the virtual environment: `source <stash-venv-path>/bin/activate`
     You should see the (stash_venv) prefix in your shell
 1. Install the AI Tagger Dependencies: `pip install -r <stashfolder>/plugins/community/ai_tagger/requirements.txt`
 1. Open Stash -> Settings -> System
