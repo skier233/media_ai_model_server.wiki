@@ -1,4 +1,4 @@
-Here is where you can find the best AI Models currently available to use with this AI server. To install/use an AI model, unzip the file and copy the folders into the folder where the AI Server is installed.
+Here is where you can find the best AI Models currently available to use with this AI server. To install/use an AI model, unzip the file and copy the folders into the folder where the AI Server is installed. (ie copy the `config` and `models` into the top-level server folder)
 |Model Name|Patron Tier|Tag Category|Tag Count|Purpose|Link|
 |----------|-----------|------------|---------|-------|----|
 |vivid galaxy|Free|Sexual Actions|10|Free GPU Only Model with 10 Sexual Action Tags|https://mega.nz/file/xG41na4R#TJ1U_fl866sv9S4WMlNc8gDZISvp-6gHIdd8jmRRCHM|
