@@ -7,7 +7,9 @@ Here is where you can find the best AI Models currently available to use with th
 |distinctive haze|VIP|Sexual Actions|36|Slightly Less Accuracy but 80% Faster|https://www.patreon.com/posts/improved-actions-108196767|
 |gentler river|Member|Sexual Actions|36|CPU compatible sexual actions model|https://www.patreon.com/posts/sexual-actions-111498537|
 |stilted glade|Member|BDSM|50|BDSM Model|https://www.patreon.com/posts/120704891?pr=true|
+|happy terrain|VIP|BDSM|50|Slightly Less Accuracy but 80% Faster|https://www.patreon.com/posts/bdsm-faster-vip-130367334|
 |fearless terrain|Member|Body Parts|37|Body Parts Model|https://www.patreon.com/posts/body-parts-model-123637050|
+|electric smoke|VIP|Body Parts|37|Slightly Less Accuracy but 80% Faster|https://www.patreon.com/posts/body-parts-vip-130367178|
 
 # Switching the currently enabled models
 To switch which AI models are currently active, run (windows) `.\select_models.ps1` or (linux) `./select_models.sh` and choose which models you want currently active.
