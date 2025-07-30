@@ -10,6 +10,7 @@ Here is where you can find the best AI Models currently available to use with th
 |happy terrain|VIP|BDSM|50|Slightly Less Accuracy but 80% Faster|https://www.patreon.com/posts/bdsm-faster-vip-130367334|
 |fearless terrain|Member|Body Parts|37|Body Parts Model|https://www.patreon.com/posts/body-parts-model-123637050|
 |electric smoke|VIP|Body Parts|37|Slightly Less Accuracy but 80% Faster|https://www.patreon.com/posts/body-parts-vip-130367178|
+|blooming star|VIP|Positions Model Beta|28|Highest Accuracy Positions Model|https://www.patreon.com/posts/135315273?pr=true
 
 # Switching the currently enabled models
 To switch which AI models are currently active, run (windows) `.\select_models.ps1` or (linux) `./select_models.sh` and choose which models you want currently active.
