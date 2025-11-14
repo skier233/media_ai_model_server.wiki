@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> The MacOS-Support is currently on Beta-Status and not well tested. Please report any issues here on GitHub or on Discord!
+>
+
+
 1. Download the newest release from the [releases tab](https://github.com/skier233/nsfw_ai_model_server/releases) in this GitHub repository.
 
 1. Unzip the contents of the release and place them where you want to run the server from.
