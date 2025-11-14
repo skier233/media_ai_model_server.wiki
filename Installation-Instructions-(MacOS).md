@@ -20,4 +20,4 @@
 1. To start the server again in the future, use `source ./start.sh`
 ## Updating Instructions
 
-To update from a previous version run (windows) `.\update.ps1` or (linux) `source ./update.sh`
+To update from a previous version run `source ./update.sh --mac`
