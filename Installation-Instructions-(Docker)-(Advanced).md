@@ -1,7 +1,5 @@
 ### Prerequisites
 
-1. Ensure Docker (< v28.0) (If you want to use 28.0 or later, I can walk you through the process in discord) is installed on your system. You can download and install Docker from [here](https://docs.docker.com/get-docker/).
-
 1. For GPU support, ensure you have the NVIDIA Container Toolkit installed. Follow the steps below to install it:
 
    - **Ubuntu:**
