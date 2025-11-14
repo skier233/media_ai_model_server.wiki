@@ -4,15 +4,15 @@
 
 1. Download any models you want to use from the [models page](https://github.com/skier233/nsfw_ai_model_server/wiki/AI-Models) and unzip and copy the contents (the config and models folders) into the AI Server folder created in the previous step.
 
-1. Install Conda by running `source ./install-conda-mac.sh`
+1. Install Conda by running `source ./install/install-conda-mac.sh`
 
-1. Run (windows) `.\install.ps1` or (linux) `source ./install.sh`
+1. Run `source ./install/install-mac.sh`
    
 1. (If using a patreon exclusive model) On the first time running the server, it will open a browser window to login with patreon to get your license.
 
 1. Proceed with [installing the stash plugin](https://github.com/skier233/nsfw_ai_model_server/wiki/Stash-Plugin-Guide), or you can run the example client from the `example_client` folder.
 
-1. To start the server again in the future, use (windows) `.\start.ps1` or (linux) `source ./start.sh`
+1. To start the server again in the future, use `source ./start.sh`
 ## Updating Instructions
 
 To update from a previous version run (windows) `.\update.ps1` or (linux) `source ./update.sh`
