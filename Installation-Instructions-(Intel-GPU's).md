@@ -9,7 +9,7 @@
 
 1. Download any models you want to use from the [models page](https://github.com/skier233/nsfw_ai_model_server/wiki/AI-Models) and unzip and copy the contents (the config and models folders) into the AI Server folder created in the previous step.
 
-1. Install Conda by running `source ./install/install-conda.sh`
+1. Install Conda by running `source ./install/install-conda-linux.sh`
 
 1. Run `source ./install/install-linux.sh --intel`
 
