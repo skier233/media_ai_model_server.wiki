@@ -34,5 +34,5 @@
    ```
  
 ### Docker Updating Instructions
-To update from a previous version run (windows) `.\update.ps1` or (linux) `source .\update.sh`.
+To update from a previous version run (windows) `.\install\update.ps1` or (linux) `source .\install\update.sh`.
 Then, rebuild the docker container again using step 2 above.
