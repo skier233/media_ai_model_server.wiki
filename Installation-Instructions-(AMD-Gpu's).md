@@ -16,16 +16,16 @@
 
 1. Download any models you want to use from the [models page](https://github.com/skier233/nsfw_ai_model_server/wiki/AI-Models) and unzip and copy the contents (the config and models folders) into the AI Server folder created in the previous step.
 
-1. Install Conda by running (windows) `.\install-conda.ps1` or (linux) `source ./install-conda.sh`
+1. Install Conda by running `source ./install/install-conda.sh`
 
-1. Run `source ./install.sh --amd`
+1. Run `source ./install/install-linux.sh --amd`
 
 1. If you use WSL: Open a Powershell as Admin, and create a Proxy for the Port, where the server runs. This is only necessary, if stash does not run on the same PC as the AI Server. Use this Command: `netsh interface portproxy add v4tov4 listenport=<YourPort> listenaddress=0.0.0.0 connectport=<YourPort> connectaddress=(wsl hostname --distribution <YourDistro> -I)`. For Distribution, use "ubuntu" if you use the default. You can find more information [here](https://learn.microsoft.com/en-us/windows/wsl/networking).
 
-1. (If using a patreon exclusive model) On the first time running the server, it will open a browser window to login with patreon to get your license. If there is no browser installed in your environment, it will give you a link to download a license. Save the license file to your models folder and start the server again with `source ./start.sh`.
+1. (If using a patreon exclusive model) On the first time running the server, it will open a browser window to login with patreon to get your license. If there is no browser installed in your environment, it will give you a link to download a license. Save the license file to your models folder.
 
 1. Proceed with [installing the stash plugin](https://github.com/skier233/nsfw_ai_model_server/wiki/Stash-Plugin-Guide), or you can run the example client from the `example_client` folder.
 
 1. To start the server again in the future, use `source ./start.sh`
 ## Updating Instructions
-To update from a previous version run (linux) `source ./update.sh --amd`
+To update from a previous version run (linux) `source ./install/update.sh --amd`
