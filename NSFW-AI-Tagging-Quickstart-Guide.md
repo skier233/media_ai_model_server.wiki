@@ -6,8 +6,7 @@
 1. Install the AI Server using the installation instructions:
    - [Reccomended Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(Recommended))
    - [Docker Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(Docker)-(Advanced))
-
-Or, alternatively look at special setup instructions:
+/nOr, alternatively look at special setup instructions:
    - [AMD Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(AMD-Gpu's))
    - [Intel GPU Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(Intel-GPU's))
    - [MacOS Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(MacOS))
