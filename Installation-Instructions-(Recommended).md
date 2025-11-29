@@ -6,7 +6,7 @@
 
 1. Install Conda by running (windows) `.\install\install-conda.ps1` or (linux) `source ./install/install-conda-linux.sh`
 
-1. Run (windows) `.\install\install.ps1` or (linux) `source ./install/install.sh`
+1. Run (windows) `.\install\install.ps1` or (linux) `source ./install/install-linux.sh`
    
 1. (If using a patreon exclusive model) On the first time running the server, it will open a browser window to login with patreon to get your license.
 
