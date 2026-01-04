@@ -1,5 +1,7 @@
 You may find that you don't care about some of the tags that the AI produces and want to remove them or tune when they are present. This is easily achievable through a few configuration files in the AI Server.
 
+# **If using AI Overhaul for tagging, [see instructions here instead](https://github.com/skier233/AIOverhaul_Plugin_Catalog_Official/blob/main/skier_aitagging/tagcustomization.md)**
+
 # Configuring Tags
 1. Navigate to ./config/post_processing/categories and choose the AI tag category with the tags you want to configure (ie actions.csv for Sexual Actions)
 1. Open the csv file in an editor like Excel on Windows or a Linux equivalent such as [Modern CSV](https://www.moderncsv.com/)
