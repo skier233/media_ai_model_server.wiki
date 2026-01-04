@@ -1,3 +1,5 @@
+## The AI Tagger Stash Plugin is deprecated. Try [AI Overhaul instead](https://github.com/skier233/Stash-AIServer/wiki/AI-Overhaul-Installation-Instructions).
+
 # Prerequisites
 
 - [Stash](https://github.com/stashapp/stash) is installed with images or scenes registered with it.
