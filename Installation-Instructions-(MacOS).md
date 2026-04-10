@@ -12,6 +12,8 @@
 1. Install Conda by running `source ./install/install-conda-mac.sh`
 
 1. Run `source ./install/install-mac.sh`
+
+1. [Download and install an AI model](https://github.com/skier233/nsfw_ai_model_server/wiki/AI-Models) and then ,to switch which AI models are currently active, run (windows) .\select_models.ps1 or (linux) ./select_models.sh.
    
 1. (If using a patreon exclusive model) On the first time running the server, it will open a browser window to login with patreon to get your license.
 
