@@ -23,6 +23,7 @@
    ```sh
    docker build -t ai_model_server .
 1. Edit the docker-compose.yml by adding the path to your stash media at the bottom: `device: <your-stash-media>`
+1. [Download and install an AI model](https://github.com/skier233/nsfw_ai_model_server/wiki/AI-Models) and then add the model name to the config/active_ai.yaml file to make it active.
 1. Start the docker container using the following command: `docker compose up`
 1. (If using a Patreon exclusive model) The first time you run the server, it'll give you a link to download a license.
       Save the license file to your models folder.
