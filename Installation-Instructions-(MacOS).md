@@ -15,7 +15,7 @@
    
 1. (If using a patreon exclusive model) On the first time running the server, it will open a browser window to login with patreon to get your license.
 
-1. Proceed with [installing the stash plugin](https://github.com/skier233/nsfw_ai_model_server/wiki/Stash-Plugin-Guide), or you can run the example client from the `example_client` folder.
+1. Proceed with [installing the stash plugin](https://github.com/skier233/Stash-AIServer/wiki/AI-Overhaul-Installation-Instructions), or you can run the example client from the `example_client` folder.
 
 1. To start the server again in the future, use `source ./start.sh`
 ## Updating Instructions
