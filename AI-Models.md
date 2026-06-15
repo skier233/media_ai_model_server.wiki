@@ -10,5 +10,12 @@ Here is where you can find the best AI Models currently available to use with th
 |electric smoke|VIP|Body Parts|37|Slightly Less Accuracy but 80% Faster|https://www.patreon.com/posts/body-parts-vip-130367178|
 |blooming star|VIP|Positions Model Beta|28|Highest Accuracy Positions Model|https://www.patreon.com/posts/135315273?pr=true
 
+# Face Packs
+|Face Source|Performer Count|Url|
+|StashDB|98,134|https://mega.nz/file/VaYmhQQA#kb8fKlgjEAfiim7Q-YZAAeOxIFIvB-ZOSAFW6adha9Y|
+|FansDB|14486|https://mega.nz/file/QawXEJoZ#Z3mlSVaTl2XYMIgVXeVOPke9Wf61E8zrO-tdrfo1YLo|
+|TPDB|4453|https://mega.nz/file/hW5UQCSB#duy4DCbl4haK99U6TDset4-0ADiYfwzD4P7kWjCcktk|
+
 # Switching the currently enabled models
 To switch which AI models are currently active, run (windows) `.\select_models.ps1` or (linux) `./select_models.sh` and choose which models you want currently active.
+OR if you are using Cove, simply select which models you want to be active from the AI settings page.
