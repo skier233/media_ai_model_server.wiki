@@ -13,7 +13,7 @@ Here is where you can find the best AI Models currently available to use with th
 # Face Packs
 |Face Source|Performer Count|Url|
 |----------|-----------|------------|
-|StashDB|98,134|https://mega.nz/file/VaYmhQQA#kb8fKlgjEAfiim7Q-YZAAeOxIFIvB-ZOSAFW6adha9Y|
+|StashDB|98,134|https://mega.nz/file/kfpAiZ4a#O1mfDrExGIJGtaQYJyb_xDZySwWcJIxQsyrfzJSK1TU|
 |FansDB|14486|https://mega.nz/file/QawXEJoZ#Z3mlSVaTl2XYMIgVXeVOPke9Wf61E8zrO-tdrfo1YLo|
 |TPDB|4453|https://mega.nz/file/hW5UQCSB#duy4DCbl4haK99U6TDset4-0ADiYfwzD4P7kWjCcktk|
 
