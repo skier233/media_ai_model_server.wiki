@@ -1,5 +1,5 @@
 # Prerequisites
-* To use this AI Server and Models you'll need to [be a patron](https://www.patreon.com/Skier) or use the free AI model with less tags
+* Many of the AI Models for this server require you to [be a patron](https://www.patreon.com/Skier). Facial Recognition Models are free as well as one of the AI tagging models.
 * Read the [Limitations](https://github.com/skier233/nsfw_ai_model_server?tab=readme-ov-file#limitations)
 
 # Setup
@@ -11,9 +11,8 @@ Or, alternatively look at special setup instructions:
    - [AMD Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(AMD-Gpu's))
    - [Intel GPU Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(Intel-GPU's))
    - [MacOS Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Installation-Instructions-(MacOS))
-   - [Cross-Computer Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Using-the-AI-Server-on-a-different-computer-from-the-Stash-Server)
+   - [Cross-Computer Installation](https://github.com/skier233/nsfw_ai_model_server/wiki/Using-the-AI-Server-on-a-different-computer-from-the-Cove-Server)
 2. Download an AI Model from the [AI Models Page](https://github.com/skier233/nsfw_ai_model_server/wiki/AI-Models).
-1. For most users, the easiest way to use the AI Server will be with [stash](https://github.com/stashapp/stash) which is a cutting edge community-driven local porn organizer for videos and images.
-1. Once stash is installed, you can [install AI Overhaul](https://github.com/skier233/Stash-AIServer/wiki/AI-Overhaul-Installation-Instructions) which replaces the old & deprecated `AI Tagger` plugin. 
-   * Or, Optionally, you can [install the AI Tagger plugin (deprecated)](https://github.com/skier233/nsfw_ai_model_server/wiki/Stash-Plugin-Guide). 
+1. For most users, the easiest way to use the AI Server will be with [cove](https://yourcove.net) which is a next generation community-driven local media organizer for videos, images, audio, and text files. [Stash](https://github.com/stashapp/stash) is also supported. For stash, install [AI Overhaul](https://github.com/skier233/Stash-AIServer/wiki/AI-Overhaul-Installation-Instructions).
+1. Once cove is installed, you can [installing the cove extension(s)](https://github.com/skier233/nsfw_ai_model_server/wiki/Installing-the-Cove-Extensions). 
 1. If you get stuck or are having issues, check out the [Common Issues page](https://github.com/skier233/nsfw_ai_model_server/wiki/Common-Issues).
