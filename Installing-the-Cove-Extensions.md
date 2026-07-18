@@ -12,3 +12,6 @@ Cove has 4 extensions (and one shared dependency) that easily allow you to inter
 # Installation
 To install any of these extensions, simply go to Settings->Extensions->Discover and install them from the list of extensions.
 Once installed, follow the instructions in the in-app manual for setup and how to use the extensions (in-app manual accessible from the ? in the top right)
+
+# Switching loaded models
+Once any of the above AI extensions are installed, you can load or unload models to be used for those extensions easily on the AI settings page at Settings->Extensions->AI.
