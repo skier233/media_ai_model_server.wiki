@@ -2,7 +2,7 @@ Here is where you can find the best AI Models currently available to use with th
 
 # Tagging Models
 |Model Name|Patron Tier|Tag Category|Tag Count|Purpose|Link|
-|----------|-----------|------------|--------|------|---|
+|----------|-----------|------|------|----|---|
 |vivid galaxy|Free|Sexual Actions|10|Free Model with 10 Sexual Action Tags|https://mega.nz/file/xG41na4R#TJ1U_fl866sv9S4WMlNc8gDZISvp-6gHIdd8jmRRCHM|
 |actions_30|Member|Sexual Actions|36|Highest Accuracy Sexual Action Model|https://www.patreon.com/Skier/posts/actions-ai-model-164208669|
 |bdsm_20|Member|BDSM|50|BDSM Model|https://www.patreon.com/Skier/posts/bdsm-ai-model-164208699|
