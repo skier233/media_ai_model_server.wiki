@@ -15,7 +15,7 @@
    
 1. (If using a patreon exclusive model) On the first time running the server, it will open a browser window to login with patreon to get your license.
 
-1. Proceed with [installing the cove extension(s)](https://github.com/skier233/nsfw_ai_model_server/wiki/Installing-the-Cove-Extensions).
+1. Proceed with [installing the Cove extension(s)](https://github.com/skier233/nsfw_ai_model_server/wiki/Installing-the-Cove-Extensions).
 
 1. To start the server again in the future, use `source ./start.sh`
 ## Updating Instructions
