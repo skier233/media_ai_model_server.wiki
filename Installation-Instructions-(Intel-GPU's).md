@@ -15,7 +15,7 @@
 
 1. If you use WSL: Open a Powershell as Admin, and create a Proxy for the Port, where the server runs. This is only necessary, if stash does not run on the same PC as the AI Server. Use this Command: `netsh interface portproxy add v4tov4 listenport=<YourPort> listenaddress=0.0.0.0 connectport=<YourPort> connectaddress=(wsl hostname --distribution <YourDistro> -I)`. For Distribution, use "ubuntu" if you use the default. You can find more information [here](https://learn.microsoft.com/en-us/windows/wsl/networking).
 
-1. (If using a patreon exclusive model) On the first time running the server, it will open a browser window to login with patreon to get your license. If there is no browser installed in your environment, it will give you a link to download a license. Save the license file to your models folder.
+1. (If using a SubscribeStar exclusive model) On the first time running the server, it will open a browser window to login with SubscribeStar to get your license. If there is no browser installed in your environment, it will give you a link to download a license. Save the license file to your models folder.
 
 1. Proceed with [installing the Cove extension(s)](https://github.com/skier233/nsfw_ai_model_server/wiki/Installing-the-Cove-Extensions).
 
