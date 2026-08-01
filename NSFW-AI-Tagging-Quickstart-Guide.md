@@ -1,5 +1,5 @@
 # Prerequisites
-* Many of the AI Models for this server require you to [be a patron](https://www.patreon.com/Skier). Facial Recognition Models are free as well as one of the AI tagging models.
+* Many of the AI Models for this server require you to [be a subscriber](https://subscribestar.adult/skier). Facial Recognition Models are free as well as one of the AI tagging models.
 * Read the [Limitations](https://github.com/skier233/nsfw_ai_model_server?tab=readme-ov-file#limitations)
 
 # Setup
