@@ -4,19 +4,19 @@ Here is where you can find the best AI Models currently available to use with th
 |Model Name|Patron Tier|Tag Category|Tag Count|Purpose|Link|
 |-------|-----|----|------|----|---|
 |vivid galaxy|Free|Sexual Actions|10|Free Model with 10 Sexual Action Tags|https://mega.nz/file/xG41na4R#TJ1U_fl866sv9S4WMlNc8gDZISvp-6gHIdd8jmRRCHM|
-|actions_30|Member|Sexual Actions|36|Highest Accuracy Sexual Action Model|https://www.patreon.com/Skier/posts/actions-ai-model-164208669|
-|bdsm_20|Member|BDSM|50|Kink/BDSM Model|https://www.patreon.com/Skier/posts/bdsm-ai-model-164208699|
-|body_20|Member|Body Parts|37|Body Parts Model|https://www.patreon.com/Skier/posts/body-parts-ai-164208713|
-|positions_20|VIP|Positions Model Beta|28|Highest Accuracy Positions Model|https://www.patreon.com/Skier/posts/positions-ai-164208724|
+|actions_30|Member|Sexual Actions|36|Highest Accuracy Sexual Action Model|https://subscribestar.adult/posts/2606422|
+|bdsm_20|Member|BDSM|50|Kink/BDSM Model|https://subscribestar.adult/posts/2621876|
+|body_20|Member|Body Parts|37|Body Parts Model|https://subscribestar.adult/posts/2621878|
+|positions_20|VIP|Positions Model Beta|28|Highest Accuracy Positions Model|https://subscribestar.adult/posts/2621881|
 
 # Other Models
 
 |Model Name|Patron Tier|Purpose|Link|
 |----------|-----------|-------|----|
 |face_rec_detector & face_rec_embedder|Free|Facial recognition models (for use with AI Faces in Cove)|https://mega.nz/file/tPICHCSI#5MeQOFYDkVy9kaPLi6Jds3h-ck6Fp9ZgJQq_ofTCf-M|
-|audioclass & audioembed|Member|Audio Intelligence models to be able to classify audio for use with recommender systems or finding similar content by audio|https://www.patreon.com/Skier/posts/audio-ai-models-164208849|
-|visual|Member|Visual Intelligence model for recommenders & to be able to find similar visual content|https://www.patreon.com/Skier/posts/visual-ai-models-164208815|
-|semvisual|Member|Semantic Visual Intelligence model for recommenders & to be able to search through content with words and phrases|https://www.patreon.com/Skier/posts/visual-ai-models-164208815|
+|audioclass & audioembed|Member|Audio Intelligence models to be able to classify audio for use with recommender systems or finding similar content by audio|https://subscribestar.adult/posts/2621887|
+|visual|Member|Visual Intelligence model for recommenders & to be able to find similar visual content|https://subscribestar.adult/posts/2621882|
+|semvisual|Member|Semantic Visual Intelligence model for recommenders & to be able to search through content with words and phrases|https://subscribestar.adult/posts/2621882|
 
 # Face Packs
 These files contain pre-computed face data for online sources of performer data and can be imported with the AI Faces extension in Cove to improve facial recognition capabilities. 
