@@ -13,7 +13,7 @@
 
 1. Run `source ./install/install-mac.sh`
    
-1. (If using a patreon exclusive model) On the first time running the server, it will open a browser window to login with patreon to get your license.
+1. (If using a SubscribeStar exclusive model) On the first time running the server, it will open a browser window to login with SubscribeStar to get your license.
 
 1. Proceed with [installing the Cove extension(s)](https://github.com/skier233/nsfw_ai_model_server/wiki/Installing-the-Cove-Extensions).
 
