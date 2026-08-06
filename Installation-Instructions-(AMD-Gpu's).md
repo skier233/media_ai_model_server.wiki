@@ -9,7 +9,7 @@
 > [!NOTE]
 > The scripts are tested on Ubuntu 24.04 WSL.
 
-1. If you use Windows, install WSL, the compatible drivers and the WSL usecase, as described in the [official WSL Documentation from AMD](https://rocm.docs.amd.com/projects/radeon/en/latest/docs/install/wsl/install-radeon.html).
+1. If you use Windows, install WSL, the rocm 7.2 drivers and the WSL usecase, as described in the [official WSL Documentation from AMD](https://rocm.docs.amd.com/projects/radeon-ryzen/en/docs-7.2/docs/install/installrad/wsl/install-radeon.html).
 1. Download the newest release from the [releases tab](https://github.com/skier233/nsfw_ai_model_server/releases) in this GitHub repository.
 
 1. Unzip the contents of the release and place them where you want to run the server from.
