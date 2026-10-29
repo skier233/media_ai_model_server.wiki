@@ -12,7 +12,7 @@ F1 across every tag each model supports.
 
 ¹ As published by each model's author, measured on their own test images (mostly anime). WD's figure is the average F1 across its tags.
 
-General taggers list thousands of tags, but on average a tag from them is wrong or missed far more often than it is with a specialized model. It is my view that thousands of tags, that are very very often wrong, is not a benefit but a detriment.
+General taggers list thousands of tags, but on average a tag from them is wrong or missed far more often than it is with a specialized model. It is my view that thousands of tags, that are very very often wrong, is not a benefit but a detriment and if your collection ends up with lots of incorrect or missed tags, then what was the point of running AI tagging in the first place?
 
 # Head to Head on Shared Tags
 Here all models are tested on the same images and the same tags: the tags that every model can detect. Each model uses its own tuned settings, the way you would actually run them.
